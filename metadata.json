@@ -1,0 +1,5 @@
+{
+  "name": "WTF",
+  "description": "A client-side web scraper that fetches and displays raw HTML from any URL using a CORS proxy. No AI, just raw data extraction.",
+  "requestFramePermissions": []
+}
